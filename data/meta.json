@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-05",
+  "generated": "2026-12-05",
   "start": "2015-01-01",
-  "data_through": "2026-06-30",
-  "quarter_label": "Q2 2026",
+  "data_through": "2026-09-30",
+  "quarter_label": "Q3 2026",
   "partial": true,
   "partial_year": 2026,
-  "note": "2026 is partial (Q2 2026 only, through Jun 30). Compare it against the same period in prior years, not against full years."
+  "note": "2026 is partial (Q3 2026 only, through Sep 30). Compare it against the same period in prior years, not against full years."
 }
